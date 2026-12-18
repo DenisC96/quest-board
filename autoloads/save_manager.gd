@@ -1,3 +1,5 @@
+extends Node
+
 const SAVE_PATH := "user://save_data.json"
 
 func save_game(data: Dictionary) -> void:
