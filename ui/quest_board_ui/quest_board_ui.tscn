@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://gfmppdih02mf"]
 
-[ext_resource type="Script" uid="uid://bkf2jst5gfabi" path="res://quest_board_ui/quest_board_ui.gd" id="1_nrq5j"]
+[ext_resource type="Script" uid="uid://bkf2jst5gfabi" path="res://ui/quest_board_ui/quest_board_ui.gd" id="1_nrq5j"]
 
 [node name="QuestBoardUI" type="Control" unique_id=824000332]
 layout_mode = 3

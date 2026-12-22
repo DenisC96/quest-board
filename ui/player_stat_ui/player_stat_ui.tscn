@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://3v07clcc67ce"]
 
-[ext_resource type="Script" uid="uid://b1ehpvjkick6o" path="res://player_stat_ui/player_stat_ui.gd" id="1_6y1yj"]
+[ext_resource type="Script" uid="uid://b1ehpvjkick6o" path="res://ui/player_stat_ui/player_stat_ui.gd" id="1_6y1yj"]
 
 [node name="PlayerStatUI" type="Control" unique_id=856796885]
 layout_mode = 3
