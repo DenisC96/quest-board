@@ -21,6 +21,8 @@ SaveManager="*uid://camxa26ud3vpv"
 
 [display]
 
+window/size/viewport_width=1800
+window/size/viewport_height=1000
 window/stretch/mode="canvas_items"
 window/stretch/aspect="expand"
 
