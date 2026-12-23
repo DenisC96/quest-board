@@ -4,3 +4,7 @@
 
 [node name="Main" type="Node" unique_id=1303918593]
 script = ExtResource("1_ig7tw")
+
+[node name="CurrentScene" type="Node" parent="." unique_id=1455251952]
+
+[node name="PersistentUI" type="CanvasLayer" parent="." unique_id=2066469301]
